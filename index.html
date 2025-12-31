@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year My Love ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: radial-gradient(circle at top, #1b1f3b, #050816);
+      overflow-x: hidden;
+    }
+
+    /* Stars */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 20% 30%, white, transparent),
+        radial-gradient(1px 1px at 70% 20%, white, transparent),
+        radial-gradient(1px 1px at 40% 80%, white, transparent),
+        radial-gradient(1px 1px at 90% 60%, white, transparent);
+      opacity: 0.8;
+      z-index: -2;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 3rem 1.2rem 5rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(2.8rem, 7vw, 4.5rem);
+      margin-bottom: 1rem;
+      animation: glow 2.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ff9ad5, 0 0 20px #ff9ad5; }
+      to { text-shadow: 0 0 20px #ffd1ea, 0 0 40px #ffd1ea; }
+    }
+
+    .lover-name {
+      display: inline-block;
+      margin: 1rem 0 2rem;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #e6c7ff;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      letter-spacing: 1px;
+    }
+
+    .lover-name strong {
+      display: inline-block;
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #ffd1ea;
+      letter-spacing: 1px;
+      text-shadow: 0 0 12px rgba(255, 182, 230, 0.8);
+    }
+
+    .message {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      padding: 2rem 1.8rem;
+      line-height: 1.9;
+      font-size: 1.05rem;
+      margin-bottom: 2.5rem;
+      text-align: justify;
+      font-family: 'Playfair Display', serif;
+      letter-spacing: 0.3px;
+    }
+
+    .hearts span {
+      position: fixed;
+      bottom: -10px;
+      font-size: 1.2rem;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(0.8); opacity: 0; }
+      10% { opacity: 0.8; }
+      100% { transform: translateY(-110vh) scale(1.4); opacity: 0; }
+    }
+
+    .why {
+      margin: 2.5rem 0;
+    }
+
+    .why h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.2rem;
+      margin-bottom: 1.2rem;
+      color: #ffd1ea;
+    }
+
+    .why ul {
+      list-style: none;
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .why li {
+      background: rgba(255,255,255,0.12);
+      padding: 0.8rem 1rem;
+      border-radius: 14px;
+      font-size: 0.95rem;
+    }
+
+    .countdown {
+      margin: 2.5rem 0;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    footer {
+      margin-top: 3rem;
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.8rem;
+      color: #ffb6e6;
+    }
+
+    .music-control {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(255,255,255,0.15);
+      border: none;
+      border-radius: 50px;
+      padding: 10px 16px;
+      color: #fff;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+    }
+
+    /* Firework style */
+
+    /* Promise candle + animation */
+    .promise {
+      display:none;
+      opacity:0;
+      transform: translateY(30px);
+      transition: all 1.2s ease;
+      position: relative;
+    }
+    .promise.show {
+      display:flex;
+      opacity:1;
+      transform: translateY(0);
+    }
+    .candle {
+      position:absolute;
+      inset:-20px;
+      z-index:-1;
+      background: radial-gradient(circle at center, rgba(255,200,220,0.25), transparent 60%);
+      animation: flicker 4s infinite ease-in-out;
+      filter: blur(12px);
+    }
+    @keyframes flicker {
+      0%{opacity:0.4;transform:scale(0.95)}
+      50%{opacity:0.7;transform:scale(1.05)}
+      100%{opacity:0.4;transform:scale(0.95)}
+    }
+
+
+    .firework {
+      position: fixed;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: #ffd1ea;
+      animation: explode 1.5s ease-out infinite;
+      opacity: 0;
+    }
+
+    @keyframes explode {
+      0% { transform: scale(0); opacity: 1; }
+      100% { transform: scale(8); opacity: 0; }
+    }
+  /* Zoom Love Text */
+    .love-zoom {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(3rem, 10vw, 6rem);
+      color: #ffd1ea;
+      z-index: 998;
+      opacity: 0;
+      pointer-events: none;
+      animation: zoomLove 8s ease-in-out forwards;
+    }
+
+    @keyframes zoomLove {
+      0% { transform: scale(0.4); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { transform: scale(1.4); opacity: 0; }
+    }
+
+    /* Screen lock overlay */
+    .screen-lock {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+      z-index: 997;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Login Overlay -->
+  <div id="loginOverlay" style="position:fixed;inset:0;z-index:1000;background:radial-gradient(circle at top,#1b1f3b,#050816);display:flex;align-items:center;justify-content:center;">
+    <div style="background:rgba(255,255,255,0.12);backdrop-filter:blur(8px);padding:2rem 1.8rem;border-radius:24px;max-width:320px;width:90%;text-align:center;box-shadow:0 20px 40px rgba(0,0,0,0.4);">
+      <h2 style="font-family:'Great Vibes',cursive;font-size:2.4rem;color:#ffd1ea;margin-bottom:0.5rem;">Welcome ✨</h2>
+      <p style="font-size:0.9rem;opacity:0.9;margin-bottom:1.2rem;">This page is only for someone special 💖</p>
+      <input id="loginInput" type="password" placeholder="Enter our secret" style="width:100%;padding:10px 14px;border-radius:18px;border:none;outline:none;margin-bottom:1rem;font-size:0.95rem;">
+      <button onclick="checkLogin()" style="background:#ffd1ea;color:#1b1f3b;border:none;border-radius:20px;padding:10px 18px;font-size:0.95rem;cursor:pointer;">Enter 💫</button>
+      <p id="loginError" style="margin-top:0.8rem;font-size:0.85rem;color:#ffb6c1;display:none;">Wrong secret… try again 🤍</p>
+    </div>
+  </div>
+
+  <!-- Background music -->
+  <audio id="bgMusic" loop>
+    <source src="Metro-Love-Proposal-BGM.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-control" onclick="toggleMusic()">🎵 Music</button>
+
+  <div class="container">
+    <h1>Happy New Year, My Love ❤️</h1>
+    
+
+    <div class="lover-name" style="margin:2.5rem 0 3rem;">
+      <div style="display:inline-block;padding:1.4rem 2rem;border-radius:24px;background:rgba(255,255,255,0.1);backdrop-filter:blur(10px);box-shadow:0 15px 40px rgba(0,0,0,0.35);">
+        <div style="font-family:'Playfair Display',serif;font-style:italic;font-size:1.15rem;color:#e6c7ff;letter-spacing:1px;margin-bottom:0.4rem;">
+          For my special one ✨
+        </div>
+        <div style="font-size:0.9rem;color:#ffd1ea;opacity:0.9;margin-bottom:0.6rem;">
+          Loving you since 2022 💫
+        </div>
+        <div style="font-family:'Dancing Script',cursive;font-size:2.6rem;color:#ffd1ea;text-shadow:0 0 18px rgba(255,182,230,0.9);">
+          Ammu
+        </div>
+      </div>
+    </div>
+
+    <div class="message">
+      Indha pudhu varusham namma kaadhalukku innoru azhagana aarambam.<br>
+      2022-la aarambicha namma kaadhal, innum innum azhaga valarndhukitte irukku.<br>
+      Un kooda irukka pora ovvoru naalum enakku oru gift madhiri.<br><br>
+      Namma rendu perum sanda potaalum, sirichu pesinaa ellaam sari aagum nu naan namburen 🤍<br>
+      Nee irukkumbodhu, ulagame konjam slow-a move aagura madhiri irukku.<br><br>
+      2025-um adhukappuram ellaa varushamum namma rendu perum onna sirichu,<br>
+      onna nadandhu, onna kanavu paathu, onna jeikkanum.
+    </div>
+
+    <section class="gallery">
+      <h2 style="font-family:'Great Vibes',cursive;font-size:2.2rem;margin-bottom:1.2rem;color:#ffd1ea;">Our Memories 📸</h2>
+      <p style="font-size:0.9rem;margin-bottom:1rem;opacity:0.85;">Namma moments – sila sirippu, sila kaadhal 💕</p>
+      <div class="photos" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-bottom:2.5rem;">
+        <img src="photos1.jpg" alt="Memory 1" style="width:100%;border-radius:16px;object-fit:cover;aspect-ratio:1/1;box-shadow:0 10px 25px rgba(0,0,0,0.3);">
+        <img src="photo 2.jpg" alt="Memory 2" style="width:100%;border-radius:16px;object-fit:cover;aspect-ratio:1/1;box-shadow:0 10px 25px rgba(0,0,0,0.3);">
+        <img src="photo 3.jpg" alt="Memory 3" style="width:100%;border-radius:16px;object-fit:cover;aspect-ratio:1/1;box-shadow:0 10px 25px rgba(0,0,0,0.3);">
+        <img src="photo 4.jpg" alt="Memory 4" style="width:100%;border-radius:16px;object-fit:cover;aspect-ratio:1/1;box-shadow:0 10px 25px rgba(0,0,0,0.3);">
+      </div>
+    </section>
+
+    <!-- Hidden Letter -->
+    <div id="letterSection" style="margin:3rem 0;opacity:0;transform:translateY(30px);transition:all 0.8s ease;">
+      <button id="letterBtn" onclick="openLetter()" style="background:rgba(255,255,255,0.15);border:none;border-radius:30px;padding:10px 20px;color:#fff;cursor:pointer;font-size:0.95rem;">Read this when you smile 😊</button>
+    </div>
+
+    <div id="letterPopup" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);backdrop-filter:blur(5px);z-index:999;align-items:center;justify-content:center;padding:1.2rem;">
+      <div style="background:rgba(255,255,255,0.12);padding:2rem 1.6rem 3.4rem;border-radius:24px;max-width:420px;width:100%;text-align:left;box-shadow:0 20px 50px rgba(0,0,0,0.4);font-family:'Dancing Script',cursive;position:relative;">
+        <h3 style="text-align:center;font-size:2.1rem;color:#ffd1ea;margin-bottom:1rem;">For You 🤍</h3>
+        <p style="font-size:1.05rem;line-height:1.85;">
+          Ammu,<br><br>
+          Idha nee padikkumbodhu sirichitu irundhaa,
+          adhu enakku pothum 🤍<br><br>
+          Namma kaadhal perfect illa nu theriyum,
+          aana adhu namma rendu perukkum romba special.<br><br>
+          Nee en life-la vandhadhu oru coincidence illa,
+          adhu en luck 🍀<br><br>
+          Enna nadandhaalum,
+          naan un pakkam thaan iruppen.
+        </p>
+        <button onclick="closeLetter()" style="position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#ffd1ea;color:#1b1f3b;border:none;border-radius:22px;padding:8px 22px;cursor:pointer;font-size:0.9rem;">Close 🤍</button>
+      </div>
+    </div>
+
+    <!-- Promise Section -->
+    <!-- Promise Section -->
+    <section class="promise" id="promiseSection" style="margin:3rem 0;justify-content:center;">
+      <div class="candle"></div>
+      <div style="background:rgba(255,255,255,0.12);backdrop-filter:blur(10px);border-radius:22px;padding:1.8rem 1.6rem;max-width:420px;box-shadow:0 15px 40px rgba(0,0,0,0.35);">
+        <p style="font-family:'Playfair Display',serif;font-size:1.05rem;line-height:1.9;color:#fff;text-align:center;">
+          Enna nadandhaalum,<br>
+          naan un pakkam thaan <span style="color:#ffd1ea;font-family:'Dancing Script',cursive;font-size:1.3rem;">Ammu</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section class="journey" style="margin:3.5rem 0;display:flex;justify-content:center;">
+      <div style="max-width:420px;width:100%;text-align:left;">
+        <h2 style="font-family:'Great Vibes',cursive;font-size:2.2rem;color:#ffd1ea;text-align:center;margin-bottom:1.5rem;">Our Journey 📖</h2>
+        <div style="position:relative;padding-left:22px;">
+          <div style="position:absolute;left:6px;top:0;bottom:0;width:2px;background:rgba(255,255,255,0.25);"></div>
+          <p style="margin-bottom:1rem;">2022 – <strong>First love</strong> 💞</p>
+          <p style="margin-bottom:1rem;">2023 – <strong>Stronger</strong> 🫶</p>
+          <p style="margin-bottom:1rem;">2024 – <strong>Together</strong> 💖</p>
+          <p style="margin-bottom:1rem;">2025 – <strong>Always</strong> 🌈</p>
+          <p>2026 – <strong>Forever, a little stronger</strong> 🕊️</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="why">
+      <h2>Why I Love You 💕</h2>
+      <ul>
+        <li>You make even ordinary days feel magical ✨</li>
+        <li>Your smile is my favorite comfort 😊</li>
+        <li>You understand me like no one else 🤍</li>
+        <li>With you, the future feels beautiful 🌈</li>
+      </ul>
+    </section>
+
+    <div class="countdown" id="countdown"></div>
+
+    <!-- End Screen Modal -->
+<div id="endScreen" class="end-screen">
+  <div class="end-card">
+    <p style="font-family:'Playfair Display',serif;font-size:1.15rem;line-height:1.9;text-align:center;">
+      Idhu oru website illa…<br>
+      <span style="font-family:'Great Vibes',cursive;font-size:2.2rem;color:#ffd1ea;">idhu namma story 🤍</span>
+    </p>
+    
+  </div>
+</div>
+
+    <footer>
+      Forever Yours – Priya Navanee 💕<br>
+      <button id="secretBtn" onclick="openSecret()" style="margin-top:1rem;background:rgba(255,255,255,0.15);border:none;border-radius:30px;padding:10px 18px;color:#fff;cursor:pointer;">Tap here Ammu 💖</button>
+    </footer>
+  </div>
+
+  <div class="hearts" id="hearts"></div>
+
+  <!-- Secret Message Popup -->
+  <div id="secretPopup" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);backdrop-filter:blur(4px);z-index:999;align-items:center;justify-content:center;">
+    <div style="background:rgba(255,255,255,0.12);padding:2rem 1.5rem;border-radius:22px;max-width:320px;text-align:center;">
+      <h3 style="font-family:'Great Vibes',cursive;font-size:2rem;color:#ffd1ea;margin-bottom:1rem;">Ammu 💕</h3>
+      <p style="font-size:0.95rem;line-height:1.7;">
+        Whatever happens in life,<br>
+        naan un kooda thaan iruppen.<br>
+        Sirippu, kashtam, ellathulayum<br>
+        indha kai un kaiya vidama irukkum 🤍<br><br>
+        <strong style="color:#ffd1ea;font-size:1.05rem;">Love you so much Ammu 💖</strong>
+      </p>
+      <button onclick="closeSecret()" style="margin-top:1.2rem;background:#ffd1ea;color:#1b1f3b;border:none;border-radius:20px;padding:8px 16px;cursor:pointer;">Close 💗</button>
+    </div>
+  </div>
+
+  <script>
+    /* Hearts */
+    const hearts = document.getElementById('hearts');
+    const emojis = ['❤️','💖','💘','💕','💗'];
+    setInterval(() => {
+      const span = document.createElement('span');
+      span.textContent = emojis[Math.floor(Math.random()*emojis.length)];
+      span.style.left = Math.random()*100 + 'vw';
+      span.style.animationDuration = 4 + Math.random()*3 + 's';
+      hearts.appendChild(span);
+      setTimeout(() => span.remove(), 7000);
+    }, 500);
+
+    /* Countdown */
+    const countdownEl = document.getElementById('countdown');
+    function updateCountdown() {
+      const now = new Date();
+      const newYear = new Date(now.getFullYear() + 1, 0, 1);
+      const diff = newYear - now;
+
+      if (diff <= 0) {
+        countdownEl.textContent = "Happy New Year Ammu 🎆💖";
+        startLoveShower();
+        clearInterval(countdownTimer);
+        return;
+      }
+
+      const d = Math.floor(diff / (1000*60*60*24));
+      const h = Math.floor((diff / (1000*60*60)) % 24);
+      const m = Math.floor((diff / (1000*60)) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+      countdownEl.textContent = `Counting down to our new beginning: ${d}d ${h}h ${m}m ${s}s ✨`;
+    }
+    const countdownTimer = setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    /* Love Shower after countdown */
+    function startLoveShower() {
+      lockScreenForMoment();
+      showZoomLove();
+      smoothIncreaseMusic();
+
+      const showerEmojis = ['❤️','💖','💘','💕','💗','✨','🎆'];
+      let count = 0;
+      const shower = setInterval(() => {
+        for (let i = 0; i < 6; i++) {
+          const span = document.createElement('span');
+          span.textContent = showerEmojis[Math.floor(Math.random()*showerEmojis.length)];
+          span.style.left = Math.random()*100 + 'vw';
+          span.style.fontSize = (1.2 + Math.random()*1.5) + 'rem';
+          span.style.position = 'fixed';
+          span.style.top = '-10px';
+          span.style.animation = 'floatUp 4s linear forwards';
+          document.body.appendChild(span);
+          setTimeout(() => span.remove(), 5000);
+        }
+        count++;
+        if (count > 15) clearInterval(shower);
+      }, 300);
+    }
+
+    function showZoomLove() {
+      const love = document.createElement('div');
+      love.className = 'love-zoom';
+      love.textContent = 'Love you 💖';
+      document.body.appendChild(love);
+      setTimeout(() => love.remove(), 8500);
+    }
+
+    function smoothIncreaseMusic() {
+      if (music.paused) return;
+      music.volume = 0.3;
+      const inc = setInterval(() => {
+        if (music.volume < 0.9) {
+          music.volume = Math.min(0.9, music.volume + 0.05);
+        } else clearInterval(inc);
+      }, 500);
+    }
+
+    function lockScreenForMoment() {
+      const lock = document.createElement('div');
+      lock.className = 'screen-lock';
+      document.body.appendChild(lock);
+      setTimeout(() => lock.remove(), 10000);
+    }
+
+    /* Login logic */
+    function checkLogin() {
+      const input = document.getElementById('loginInput').value.trim();
+      const error = document.getElementById('loginError');
+      const overlay = document.getElementById('loginOverlay');
+
+      // CHANGE THIS SECRET WORD 👇
+      const SECRET = 'ammu';
+
+      if (input.toLowerCase() === SECRET) {
+        overlay.style.opacity = '0';
+        setTimeout(() => overlay.style.display = 'none', 600);
+      } else {
+        error.style.display = 'block';
+      }
+    }
+
+    /* Music */
+    const music = document.getElementById('bgMusic');
+    function toggleMusic() {
+      if (music.paused) music.play(); else music.pause();
+    }
+
+    /* Fireworks */
+    setInterval(() => {
+      const fw = document.createElement('div');
+      fw.className = 'firework';
+      fw.style.left = Math.random()*100 + 'vw';
+      fw.style.top = Math.random()*60 + 'vh';
+      document.body.appendChild(fw);
+      setTimeout(() => fw.remove(), 1500);
+    }, 1200);
+
+    /* Secret popup logic */
+    const secretPopup = document.getElementById('secretPopup');
+    function openSecret() {
+      secretPopup.style.display = 'flex';
+    }
+    function closeSecret() {
+      secretPopup.style.display = 'none';
+    }
+
+    /* Hidden letter logic */
+    const letterPopup = document.getElementById('letterPopup');
+    const letterBtn = document.getElementById('letterBtn');
+    const letterSection = document.getElementById('letterSection');
+
+    function openLetter() {
+  letterPopup.style.display = 'flex';
+  letterBtn.style.display = 'none';
+}
+
+    function closeLetter() {
+  letterPopup.style.display = 'none';
+  letterSection.style.display = 'none';
+  const promise = document.getElementById('promiseSection');
+  promise.classList.add('show');
+}
+
+
+    // Show letter button ONLY after user scrolls AND section is in view
+let hasScrolled = false;
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 120) hasScrolled = true;
+});
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting && hasScrolled) {
+      letterSection.style.opacity = '1';
+      letterSection.style.transform = 'translateY(0)';
+      observer.unobserve(letterSection); // show only once
+    }
+  });
+}, { threshold: 0.5 });
+
+observer.observe(letterSection);
+    /* End screen one-time modal logic */
+const endScreen = document.getElementById('endScreen');
+let endShown = localStorage.getItem('endShown');
+
+window.addEventListener('scroll', () => {
+  if (endShown) return;
+  if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 80) {
+    endScreen.style.display = 'flex';
+    localStorage.setItem('endShown','true');
+    endShown = true;
+  }
+});
+
+function closeEndScreen(){
+  endScreen.style.display = 'none';
+}
+    window.addEventListener('scroll', () => {
+      const rect = endScreen.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 120) {
+        endScreen.style.opacity = '1';
+        endScreen.style.transform = 'translateY(0)';
+      }
+    });
+
+  </script>
+
+</body>
+</html>
